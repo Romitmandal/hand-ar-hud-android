@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing files
+*.jks
+*.keystore
+*.p12
+*.otp
+keystore.properties
+
+# Downloaded ML model binary (fetched during CI or via Gradle task)
+app/src/main/assets/hand_landmarker.task

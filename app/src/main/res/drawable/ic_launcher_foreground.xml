@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer segmented AR reticle -->
+    <path
+        android:pathData="M54,24 A30,30 0 0,1 82,44"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M82,64 A30,30 0 0,1 54,84"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,84 A30,30 0 0,1 26,64"
+        android:strokeColor="#00FF9C"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M26,44 A30,30 0 0,1 54,24"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round" />
+    <!-- Stylized hand skeleton lines -->
+    <path
+        android:pathData="M54,67 L41,56 L36,48 M54,67 L46,49 L44,35 M54,67 L54,46 L54,31 M54,67 L62,49 L64,35 M54,67 L69,55 L72,44"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Palm center node -->
+    <path
+        android:fillColor="#00FF9C"
+        android:pathData="M54,63a4,4 0 1,0 0,8a4,4 0 1,0 0,-8z" />
+    <!-- Fingertip nodes -->
+    <path
+        android:fillColor="#E8F9FF"
+        android:pathData="M36,45.5a2.5,2.5 0 1,0 0,5a2.5,2.5 0 1,0 0,-5z M44,32.5a2.5,2.5 0 1,0 0,5a2.5,2.5 0 1,0 0,-5z M54,28.5a2.5,2.5 0 1,0 0,5a2.5,2.5 0 1,0 0,-5z M64,32.5a2.5,2.5 0 1,0 0,5a2.5,2.5 0 1,0 0,-5z M72,41.5a2.5,2.5 0 1,0 0,5a2.5,2.5 0 1,0 0,-5z" />
+</vector>

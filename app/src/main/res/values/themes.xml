@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HandArHud" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/hud_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/hud_bg</item>
+        <item name="colorPrimary">@color/hud_cyan</item>
+        <item name="colorPrimaryVariant">@color/hud_cyan_dim</item>
+        <item name="colorSecondary">@color/hud_green</item>
+        <item name="android:textColorPrimary">@color/hud_text_primary</item>
+        <item name="android:textColorSecondary">@color/hud_text_secondary</item>
+    </style>
+
+    <style name="HudDialogTheme" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="android:background">@color/hud_surface_solid</item>
+        <item name="colorAccent">@color/hud_cyan</item>
+        <item name="android:textColorPrimary">@color/hud_text_primary</item>
+        <item name="android:textColorSecondary">@color/hud_text_secondary</item>
+    </style>
+</resources>

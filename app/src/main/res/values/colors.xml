@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hud_bg">#FF060A12</color>
+    <color name="hud_surface">#CC0A1320</color>
+    <color name="hud_surface_solid">#FF0C1624</color>
+    <color name="hud_cyan">#FF00E5FF</color>
+    <color name="hud_cyan_dim">#5500E5FF</color>
+    <color name="hud_green">#FF00FF9C</color>
+    <color name="hud_amber">#FFFFB300</color>
+    <color name="hud_red">#FFFF4B6E</color>
+    <color name="hud_text_primary">#FFE8F9FF</color>
+    <color name="hud_text_secondary">#FF88AEC0</color>
+    <color name="launcher_bg">#FF060C14</color>
+</resources>

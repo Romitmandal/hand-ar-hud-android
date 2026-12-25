@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hand AR HUD</string>
+    <string name="hud_title">HAND AR HUD</string>
+    <string name="status_init">INIT</string>
+    <string name="status_ready">READY</string>
+    <string name="status_locked">LOCKED</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_no_hand">SCAN</string>
+    <string name="status_no_cam">NO CAM</string>
+    <string name="toggle_actions_on">CTRL: ON</string>
+    <string name="toggle_actions_off">CTRL: OFF</string>
+    <string name="select_app_title">Select Victory Gesture App</string>
+    <string name="permission_title">Camera Access Required</string>
+    <string name="permission_body">Hand AR HUD tracks your hand locally in real time using MediaPipe on-device. No video is ever recorded or sent off your phone.</string>
+    <string name="permission_grant">Grant Camera Access</string>
+    <string name="permission_settings">Open App Settings</string>
+    <string name="camera_error_title">Camera Unavailable</string>
+    <string name="gesture_hint">Palm: Ready  •  Pinch: Play/Pause  •  Up/Down: Volume  •  Victory: App  •  Fist: Lock</string>
+</resources>
